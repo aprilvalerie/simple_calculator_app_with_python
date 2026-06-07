@@ -16,4 +16,6 @@ class Calculator:
         def divide(self):
             self.result = self.num1 / self.num2
 
-        def run(self): 
+        def run(self):
+
+            while True:
