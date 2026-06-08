@@ -4,18 +4,23 @@ class Calculator:
         self.num2 = 0
         self.result = 0
 
-        def add(self):
+    def add(self):
             self.result = self.num1 + self.num2
 
-        def subtract(self):
+    def subtract(self):
             self.result = self.num1 - self.num2
 
-        def multiply(self):
+    def multiply(self):
             self.result = self.num1 * self.num2
 
-        def divide(self):
+    def divide(self):
             self.result = self.num1 / self.num2
 
-        def run(self):
+    def run(self):
 
-            while True:
+        while True:
+            print("1. Addition")
+            print("2. Subtraction")
+            print("3. Multiplication")
+            print("4. Division")
+
