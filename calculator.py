@@ -68,4 +68,5 @@ class Calculator:
             break
 
 my_calculator = Calculator()
+
 my_calculator.run()
